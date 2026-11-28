@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ticketcheck"
+version = "0.2.0"
+description = "操作票唱票智能校核核心引擎（结构化解析 + 安全规则校核 + 复诵核对）"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+
+[project.scripts]
+ticketcheck = "ticketcheck.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["ticketcheck*"]
+
+[tool.ruff]
+line-length = 100
