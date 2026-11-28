@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+assetcheck
+*.egg-info/
+dist/
+build/
