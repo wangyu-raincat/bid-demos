@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "paperassist"
+version = "0.2.0"
+description = "AI 论文科研助理：文献检索、比较矩阵、研究简报与优先阅读清单（离线确定性）"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+
+[project.scripts]
+paperassist = "paperassist.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["paperassist*"]
+
+[tool.ruff]
+line-length = 100
